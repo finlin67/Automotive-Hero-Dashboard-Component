@@ -1,11 +1,18 @@
-<div align="center">
+# Automotive Hero Dashboard Component
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Description
+This project features a high-fidelity, animated sales enablement tile designed for automotive analytics dashboards. It visualizes the customer journey curve from awareness to purchase, highlighting key metrics like incremental revenue and conversion rates. The component is fully isolated and responsive within its aspect ratio, replacing legacy SVG implementations with performant React code.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
+- **React 18+**: Component architecture and state management.
+- **Tailwind CSS**: Utility-first styling with custom color mapping (`amber-500`, `orange-500`).
+- **Framer Motion**: Complex path drawing, spring physics, and staggered entrance animations.
+- **Lucide React**: Modern, consistent iconography replacing Google Material Symbols.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Usage
+1. Ensure dependencies are installed: `npm install framer-motion lucide-react`.
+2. Import the component: `import AutoTile from './components/AutoTile';`.
+3. Place `<AutoTile />` inside a flex container or grid. It defaults to a max-width of 600px and maintains a 1:1 aspect ratio.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## App Name
+AutomotiveHero Dashboard
